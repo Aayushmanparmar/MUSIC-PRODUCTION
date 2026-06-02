@@ -1,0 +1,186 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #0f172a;
+    color: white;
+}
+
+/* HERO */
+
+.hero {
+    min-height: 100vh;
+    background: linear-gradient(
+        135deg,
+        #0f172a,
+        #1e3a8a,
+        #7c3aed
+    );
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 30px 80px;
+}
+
+nav h1 {
+    font-size: 30px;
+}
+
+nav ul {
+    display: flex;
+    gap: 30px;
+    list-style: none;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #22c55e;
+}
+
+.hero-content {
+    text-align: center;
+    margin-top: 180px;
+}
+
+.hero-content h2 {
+    font-size: 70px;
+    margin-bottom: 20px;
+}
+
+.hero-content p {
+    font-size: 24px;
+    margin-bottom: 40px;
+}
+
+.button {
+    display: inline-block;
+    background: #22c55e;
+    color: white;
+    text-decoration: none;
+    padding: 15px 35px;
+    border-radius: 50px;
+    transition: 0.3s;
+}
+
+.button:hover {
+    transform: scale(1.05);
+}
+
+/* SECTIONS */
+
+.instruments,
+.daws,
+.workflow {
+    padding: 80px;
+}
+
+.instruments h2,
+.daws h2,
+.workflow h2 {
+    margin-bottom: 30px;
+    font-size: 45px;
+}
+
+/* CARDS */
+
+.card-container {
+    display: flex;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.card {
+    flex: 1;
+    min-width: 280px;
+    background: #1e293b;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0px 0px 20px rgba(0,0,0,0.4);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+}
+
+.card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.card h3,
+.card p {
+    padding: 20px;
+}
+
+/* DAW SECTION */
+
+.daw-section {
+    display: flex;
+    gap: 50px;
+    align-items: center;
+    padding: 80px;
+}
+
+.daw-text {
+    flex: 1;
+}
+
+.daw-text h2 {
+    font-size: 45px;
+    margin-bottom: 20px;
+}
+
+.daw-text p {
+    font-size: 20px;
+    margin-bottom: 20px;
+}
+
+.daw-image {
+    flex: 1;
+}
+
+.daw-image img {
+    width: 100%;
+    border-radius: 20px;
+}
+
+/* WORKFLOW */
+
+.steps {
+    display: flex;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.step {
+    width: 250px;
+    background: #1e293b;
+    padding: 25px;
+    border-radius: 20px;
+}
+
+/* FOOTER */
+
+footer {
+    background: #020617;
+    text-align: center;
+    padding: 40px;
+}
